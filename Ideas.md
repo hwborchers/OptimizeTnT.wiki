@@ -1,3 +1,5 @@
+## Introduction
+
 ## Univariate Optimization
 
 * Methods for univariate optimization
