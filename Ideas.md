@@ -8,16 +8,17 @@
 ## Unconstraint Optimization
 
 * `optim` and its options
-* Projections as optimization problems
-* The Remez method
+* Derivative-free optimization
 
 ## Optimization under Constraints
 
-* Equality constraints only
-* Derivative-free optimization
+* Linear equality constraints only
+* Projections as optimization problems
 
 ## Convex Optimization
 
 ## Global Optimization
 
-## Test Cases
+## Special Cases
+
+* The Remez method
